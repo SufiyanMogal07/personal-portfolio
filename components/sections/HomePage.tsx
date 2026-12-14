@@ -59,7 +59,7 @@ const HomePage = () => {
         <div className="flex gap-x-4">
           <a
             target="_blank"
-            href="/resume/sufiyan_mogal_resume.pdf"
+            href="/resume/sufiyanMogalResume.pdf"
             rel="noopener noreferrer"
           >
             <button className="border dark:border-gray-100/20 dark:hover:bg-black/10 backdrop-blur-sm hover:shadow-md shadow-sm shadow-blue-700 px-4 py-2.5 rounded-lg flex items-center transition-all duration-300 text-base">
