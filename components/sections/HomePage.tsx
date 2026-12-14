@@ -26,23 +26,26 @@ const HomePage = () => {
         </h3>
 
         <h4 className="text-[16px] md:text-[25px] font-bold text-slate-600 dark:text-slate-300">
-          Full Stack Developer specializing in React, Next.js, TypeScript,
-          Node.js, and PostgreSQL.
+          Junior Full Stack Developer building with React, Next.js, and Node.js.
         </h4>
       </div>
 
       <div className="text-[15px] md:text-[17px] lg:text-[20px] md:leading-7 text-gray-500 dark:text-gray-400">
         <h3>
-         I build scalable web applications with a strong focus on user experience, perfomance, and maintainable architecture. Previously contributed to a production vehicle marketplace platform at Awwaltech.
+          I build web applications with React, Next.js, TypeScript, Node.js,
+          and PostgreSQL. At Awwaltech, I worked on production frontend
+          features, including API integrations, search, filtering, and
+          responsive UI.
         </h3>
       </div>
 
       <div className="mt-2 flex flex-wrap justify-start gap-3 text-sm md:text-base">
         {[
           "TypeScript",
-          "React",
+          "React.js",
           "Next.js",
           "Node.js",
+          "Express.js",
           "PostgreSQL",
           "Prisma",
         ].map((tech) => (

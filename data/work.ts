@@ -27,7 +27,7 @@ export const experienceData: experienceDataType[] = [
     date: "July 2025 - October 2025 (4 months)",
     location: "Noida (Remote)",
     description:
-      "Contributed to a live vehicle marketplace platform by building frontend features with Next.js, React, TypeScript, and TailwindCSS. Integrated APIs, improved search and filtering experiences, resolved production issues, and collaborated closely with backend developers in an Agile",
+      "Resolved 100+ production issues across frontend logic, UI/UX, API integration, routing edge cases, and responsive design using Next.js, TypeScript, and Tailwind CSS. Built URL-synced search, filtering, and sorting that preserves state across navigation, implemented location search with Google Maps Places API, and developed API-driven forms.",
   },
 ];
 
@@ -41,28 +41,30 @@ export const projectData: projectDataType[] = [
       "Next.js",
       "TypeScript",
       "Node.js",
+      "Express.js",
       "PostgreSQL",
       "Prisma",
       "JWT",
+      "Zustand",
     ],
-   description:
-  "A full-stack job application tracking platform built with Next.js, Node.js, PostgreSQL, and Prisma. Features authentication, job tracking, notes, favourites, and dashboard statistics to help users monitor applications and interview progress.",
+    description:
+      "Track job applications and interviews with search, filtering, and dashboard analytics. Includes JWT authentication and protected routes, with Zustand for client-side state. Built with Next.js, TypeScript, Node.js, Express.js, PostgreSQL, and Prisma; deployed on Vercel, Render, and Supabase.",
   },
   {
     thumbnail: "/images/projects/crm_dashboard.png",
-    name: "CRM (Customer Relationship Management)",
+    name: "Tours & Travel CRM",
     live: "https://tour-verse-crm.infinityfreeapp.com/",
     github: "https://github.com/SufiyanMogal07/travel-crm",
     tags: [
       "PHP",
       "MySQL",
-      "JWT",
+      "JavaScript",
       "REST API",
       "Bootstrap",
       "RBAC",
     ],
     description:
-  "A full-stack CRM system built to manage customer workflows securely across multiple organizations. Features JWT authentication, role-based access control, multi-admin data isolation, and modular REST APIs designed for scalability and maintainability.",
+      "Built a full-stack CRM to manage customer workflows across multiple organizations, with role-based access and authentication. It uses PHP, MySQL, JavaScript, Bootstrap, and REST APIs.",
   },
   // {
   //   thumbnail: "/images/projects/gsap_creative_website.png",
