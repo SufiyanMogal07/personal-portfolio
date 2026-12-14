@@ -7,8 +7,8 @@ interface MobileNavigationProps {
 }
 export const MobileNavigation = ({ onClose }: MobileNavigationProps) => {
   return (
-    <div className="bg-black/50 backdrop-blur-sm md:hidden fixed inset-0 h-screen z-50 w-full">
-      <div className="h-full flex flex-col justify-center space-y-8">
+    <div className="bg-slate-100/50 dark:bg-black/50 backdrop-blur-md md:hidden fixed inset-0 h-screen z-50 w-full">
+      <div className="h-full flex flex-col justify-center">
         {navData.map((value) => {
           return (
             <span
@@ -16,7 +16,7 @@ export const MobileNavigation = ({ onClose }: MobileNavigationProps) => {
                 handleSectionScroll(value.url);
                 onClose();
               }}
-              className="text-2xl font-mono border-b pb-1 text-gray-100 border-gray-100/20 text-center cursor-pointer"
+              className="text-2xl font-mono border-b py-4 text-slate-800 border-slate-700/30 dark:text-gray-100 dark:border-gray-100/20 text-center cursor-pointer hover:bg-black/5 dark:hover:bg-white/10 duration-400 ease-linear"
               key={value.id}
             >
               {value.label}
